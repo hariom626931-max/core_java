@@ -3,7 +3,9 @@
 public class Ques2 {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		java.util.scanner sc=new java.util.scanner(Syatem.in);
+		
+		
 
 	}
 
